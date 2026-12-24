@@ -64,8 +64,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.61.tar.xz",
-                    "sha256": "59698b8fdf3db2dae03bb492826168dd9073ff762ccc11e980306aabe97087aa",
+                    "url": "https://download.gnome.org/sources/libgsf/1.14/libgsf-1.14.62.tar.xz",
+                    "sha256": "2d6fa7887b7081e0391af6532c23c9cbb6d4ab10ee8bfe7f7ee503668dcc6de5",
                     "x-checker-data": {
                         "type": "gnome",
                         "name": "libgsf",
@@ -187,8 +187,8 @@
             "sources": [
                 {
                     "type": "archive",
-                    "url": "https://download.gnome.org/sources/goffice/0.10/goffice-0.10.62.tar.xz",
-                    "sha256": "500eaff50628faa75adb3cd560236a4db498d9e7c52c036b78fa9a57f21805b3",
+                    "url": "https://download.gnome.org/sources/goffice/0.10/goffice-0.10.63.tar.xz",
+                    "sha256": "ccadf51f861084571c2d3507a0d0ece45a399bfeae4a6cad8201ee1c0ebf2cce",
                     "x-checker-data": {
                         "type": "gnome",
                         "name": "goffice",
